@@ -400,7 +400,10 @@
   var calloutTimer = null;
   function clearCalloutSoon() {
     clearTimeout(calloutTimer);
-    calloutTimer = setTimeout(function () { el.callout.className = 'callout'; }, 1300);
+    calloutTimer = setTimeout(function () {
+      el.callout.className = 'callout';
+      el.callout.innerHTML = '';
+    }, 1320);
   }
 
   /* ===================================================================
